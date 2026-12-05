@@ -1,0 +1,37 @@
+[
+  {
+    "section_id": "Policy §1.1",
+    "title": "Involuntary Cancellation Eligibility",
+    "content": "Only bookings with status CANCELLED due to airline disruption qualify for complimentary involuntary rebooking. Active ON_TIME bookings are not eligible for free disruption rebooking."
+  },
+  {
+    "section_id": "Policy §2.1",
+    "title": "Rebooking Fee Waiver",
+    "content": "All change fees and rebooking penalties are waived (INR 0) for passengers affected by an airline-initiated flight cancellation within 48 hours of original departure."
+  },
+  {
+    "section_id": "Policy §3.1",
+    "title": "Same-Cabin Rebooking Guarantee",
+    "content": "Passengers rebooked into the same cabin class (or a lower cabin class) pay INR 0 fare difference, regardless of the current retail ticket price."
+  },
+  {
+    "section_id": "Policy §3.2",
+    "title": "Cabin Upgrade Fare Difference",
+    "content": "If a passenger voluntarily switches to a higher cabin during rebooking (for example, Economy Flex or Economy Saver to Business class), the change fee remains waived, but the passenger pays the fixed cabin upgrade fare difference (INR 1,200 Saver to Flex; INR 7,500 Flex to Business; INR 8,500 Saver to Business)."
+  },
+  {
+    "section_id": "Policy §4.1",
+    "title": "Sold-Out Time Windows and Adjacent Flights",
+    "content": "When no seats remain in the requested departure time window, the assistant must disclose zero availability and proactively suggest the nearest open flights on the same route in adjacent time windows or the next day."
+  },
+  {
+    "section_id": "Policy §5.1",
+    "title": "Ambiguous Booking Verification",
+    "content": "When a passenger looks up a booking by last name without a PNR and multiple cancelled records match, the assistant must list the matching routes and ask the passenger to confirm their PNR or destination before modifying any itinerary."
+  },
+  {
+    "section_id": "Policy §6.1",
+    "title": "Scope of Automated Rebooking Assistant",
+    "content": "This assistant handles cancelled flight rebooking and disruption policy inquiries only. Hotel vouchers, meal coupons, airport transfers, and lost baggage claims are handled at the airport customer care desk."
+  }
+]
