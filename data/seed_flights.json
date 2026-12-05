@@ -1,0 +1,72 @@
+{
+  "bookings": [
+    {
+      "pnr": "AI901X",
+      "passenger_name": "Aarav Sharma",
+      "last_name": "Sharma",
+      "origin": "DEL",
+      "destination": "BLR",
+      "flight_id": "SL-101",
+      "date": "2026-12-06",
+      "fare_class": "Economy Flex",
+      "status": "CANCELLED"
+    },
+    {
+      "pnr": "AI902Y",
+      "passenger_name": "Priya Verma",
+      "last_name": "Verma",
+      "origin": "DEL",
+      "destination": "BOM",
+      "flight_id": "SL-204",
+      "date": "2026-12-06",
+      "fare_class": "Economy Saver",
+      "status": "CANCELLED"
+    },
+    {
+      "pnr": "AI903Z",
+      "passenger_name": "Rohan Verma",
+      "last_name": "Verma",
+      "origin": "DEL",
+      "destination": "HYD",
+      "flight_id": "SL-209",
+      "date": "2026-12-06",
+      "fare_class": "Economy Flex",
+      "status": "CANCELLED"
+    },
+    {
+      "pnr": "AI904W",
+      "passenger_name": "Meera Nair",
+      "last_name": "Nair",
+      "origin": "BLR",
+      "destination": "MAA",
+      "flight_id": "SL-305",
+      "date": "2026-12-06",
+      "fare_class": "Economy Flex",
+      "status": "ON_TIME"
+    },
+    {
+      "pnr": "AI905V",
+      "passenger_name": "Kabir Mehta",
+      "last_name": "Mehta",
+      "origin": "BOM",
+      "destination": "DEL",
+      "flight_id": "SL-500",
+      "date": "2026-12-06",
+      "fare_class": "Economy Flex",
+      "status": "CANCELLED"
+    }
+  ],
+  "flights": [
+    {"flight_id": "SL-412", "origin": "DEL", "destination": "BLR", "date": "2026-12-06", "departure_time": "19:15", "time_window": "evening", "fare_class": "Economy Flex", "seats_available": 4, "stops": 0},
+    {"flight_id": "SL-415", "origin": "DEL", "destination": "BLR", "date": "2026-12-06", "departure_time": "21:30", "time_window": "evening", "fare_class": "Economy Flex", "seats_available": 2, "stops": 0},
+    {"flight_id": "SL-418", "origin": "DEL", "destination": "BLR", "date": "2026-12-06", "departure_time": "20:00", "time_window": "evening", "fare_class": "Business", "seats_available": 3, "stops": 0},
+    {"flight_id": "SL-420", "origin": "DEL", "destination": "BLR", "date": "2026-12-07", "departure_time": "08:15", "time_window": "morning", "fare_class": "Business", "seats_available": 5, "stops": 0},
+    {"flight_id": "SL-422", "origin": "DEL", "destination": "BLR", "date": "2026-12-07", "departure_time": "09:45", "time_window": "morning", "fare_class": "Economy Flex", "seats_available": 6, "stops": 0},
+    {"flight_id": "SL-601", "origin": "DEL", "destination": "BOM", "date": "2026-12-06", "departure_time": "18:30", "time_window": "evening", "fare_class": "Economy Saver", "seats_available": 5, "stops": 0},
+    {"flight_id": "SL-602", "origin": "DEL", "destination": "BOM", "date": "2026-12-07", "departure_time": "07:30", "time_window": "morning", "fare_class": "Economy Flex", "seats_available": 4, "stops": 0},
+    {"flight_id": "SL-609", "origin": "DEL", "destination": "HYD", "date": "2026-12-06", "departure_time": "19:45", "time_window": "evening", "fare_class": "Economy Flex", "seats_available": 3, "stops": 0},
+    {"flight_id": "SL-501", "origin": "BOM", "destination": "DEL", "date": "2026-12-06", "departure_time": "14:00", "time_window": "afternoon", "fare_class": "Economy Flex", "seats_available": 0, "stops": 0},
+    {"flight_id": "SL-502", "origin": "BOM", "destination": "DEL", "date": "2026-12-06", "departure_time": "18:45", "time_window": "evening", "fare_class": "Economy Flex", "seats_available": 3, "stops": 0},
+    {"flight_id": "SL-503", "origin": "BOM", "destination": "DEL", "date": "2026-12-07", "departure_time": "08:00", "time_window": "morning", "fare_class": "Economy Flex", "seats_available": 5, "stops": 0}
+  ]
+}
