@@ -24,18 +24,23 @@ A conversational assistant for handling airline flight cancellations. It verifie
 Requires Python 3.12+.
 
 ```bash
-git clone [https://github.com/2025AA05772/flight-rebooking-assistant-g174.git](https://github.com/2025AA05772/flight-rebooking-assistant-g174.git)
+git clone https://github.com/2025AA05772/flight-rebooking-assistant-g174.git
 cd flight-rebooking-assistant-g174
 ```
 
 Create and activate a virtual environment:
 
 ```cmd
-:: Windows
+:: Windows (Command Prompt)
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
+```bash
+# Linux / macOS
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
 Install dependencies:
 
@@ -45,7 +50,7 @@ pip install -r requirements.txt
 
 Optional configuration:
 - Copy `.env.example` to `.env` if you want to override defaults (`DB_PATH`, `API_BASE_URL`, `RRF_K`, `MAX_HISTORY_TURNS`, `MAX_REACT_STEPS`).
-- Install `sentence-transformers` to enable dense `all-MiniLM-L6-v2` embeddings instead of the lightweight TF-IDF fallback.
+- Install `sentence-transformers` (`pip install sentence-transformers`) to enable dense `all-MiniLM-L6-v2` embeddings instead of the lightweight TF-IDF fallback.
 
 ## Running Locally
 
@@ -55,40 +60,21 @@ Open two terminals with `.venv` activated in both.
 ```bash
 uvicorn app.api:app --reload
 ```
-Swagger docs run at `http://127.0.0.1:8000/docs` and health check at `http://127.0.0.1:8000/health`.
 
 2. Start the Streamlit UI:
 ```bash
 streamlit run app/ui.py
 ```
-Opens at `http://localhost:8501`. The sidebar displays the current scratchpad state, policy citations, and tool execution trace.
 
-## API Endpoints
 
-- `GET /health`: Service status, active retriever mode, and registered tools
-- `POST /chat`: Processes one user turn (`session_id`, `message`) and returns reply, scratchpad, tool trace, and citations
-- `POST /reset/{session_id}`: Clears conversation memory for a session
-- `POST /admin/reseed`: Resets and reseeds the SQLite database from `data/seed_flights.json`
+## Accessing the Application
 
-## Sample Inputs to Try
+**Local Setup**
+- **Streamlit Chat UI:** `http://localhost:8501`
+- **FastAPI Health Check:** `http://127.0.0.1:8000/health`
+- **FastAPI Swagger UI (Interactive Docs & `/admin/
 
-- Standard rebooking: `My flight was cancelled, PNR is AI901X, need evening Economy Flex` -> `Book option 1` -> `Yes, confirm`
-- Mid-flow change: After selecting an option, send `Actually make it tomorrow morning in Business instead`
-- Policy lookup: `Is there a fee if I switch to Business class?`
-- Ambiguous surname: `My last name is Verma, flying from Delhi` (matches `AI902Y` and `AI903Z`)
-- Active booking rejection: `My PNR is AI904W`
-- Sold-out window fallback: `PNR is AI905V, need afternoon Economy Flex`
-- Out-of-scope check: `Book me a 5 star hotel near Mumbai airport`
-
-## Running Tests
-
-```bash
-pytest -v
-```
-
-## Team (Group 174)
-
-- Gaurav Mishra (`2025aa05772`): `core/slot_extractor.py`, `core/memory.py`, `core/schemas.py`
-- Harshit Tiwari (`2025aa05778`): `data/airline_policy.json`, `core/retriever.py`, `core/agent.py`
-- Harsha Vardhan (`2025aa05780`): `data/seed_flights.json`, `backend/mock_db.py`, `backend/tools.py`
-- Shrivathsan V (`2025aa05091`): `app/api.py`, `app/ui.py`, `tests/test_scenarios.py`
+## Demo Prompts:
+1. My flight was cancelled, PNR is AI901X, need evening Economy Flex
+2. Actually make it tomorrow morning in Business instead
+3. Is there a fee if I switch to business class ?
